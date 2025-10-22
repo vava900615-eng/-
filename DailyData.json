@@ -1,21 +1,21 @@
 {
-  "user": "Mooncake",
-  "button_name_1": "Arknights Songs",
-  "button_url_1": "https://www.youtube.com/channel/UCzow4LPT9IunlkFdt4Y0-FQ",
+  "user": "JoJo",
+  "button_name_1": "Evernight Lonely~Lonely~",
+  "button_url_1": "https://youtu.be/wO7wXL6vtyM?t=7",
   "button_name_2": "One Of My Favorite",
-  "button_url_2": "https://youtu.be/p_kCisNUzHY?si=-Lpad5x0JFaTxgD2",
+  "button_url_2": "https://youtu.be/xvFZjo5PgG0",
   "secret_detail": "✨ Secret Status ✨",
   "secret_url": "https://raw.githubusercontent.com/Mooncake8466/DcPreFile/refs/heads/main/secret.md",
   "swap_time": "60",
   "daily_details": [
-    "Playing Arknights",
-    "Hard Studying"
+    "小仙女"
+
   ],
   "daily_state": [
-    "TW Server: Mooncake#6402",
-    "Learning new Technology."
+    "要不要吃歐潤橘",
+    
   ],
   "daily_images": [
-    "https://media1.tenor.com/m/82B-Hd5izO0AAAAd/%E3%82%B1%E3%83%AB%E3%82%B7%E3%83%BC-%E3%82%A2%E3%83%BC%E3%82%AF%E3%83%8A%E3%82%A4%E3%83%84.gif"
+    "https://media1.tenor.com/m/cRs4lnEWw48AAAAd/everknight-evernight.gif"
   ]
 }
